@@ -1,7 +1,7 @@
 import { api } from "@/api/api";
-import { Header } from "@/components/header/header";
 import { Button } from "@/components/login/button";
 import { Footer } from "@/components/login/footer";
+import { Header } from "@/components/login/header/header";
 import { Input } from "@/components/login/inpu";
 import { useUserStore } from "@/store/useUserStore";
 import { User } from "@/types/User";
@@ -39,7 +39,7 @@ export default function Signin() {
             return
         }
 
-        router.replace('/atividades/atividade')
+        router.replace('/resumo')
     }
 
     const getUser = async (): Promise<User | null> => {
@@ -61,7 +61,7 @@ export default function Signin() {
     }, [])
 
     if (user) {
-        router.navigate('/atividades/atividade')
+        router.replace('/resumo')
     }
 
     return (

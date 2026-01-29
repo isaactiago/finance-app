@@ -2,11 +2,9 @@ import { useUserStore } from "@/store/useUserStore";
 import { Text, View } from "react-native";
 
 export default function Atividade() {
-    const { user } = useUserStore()
-
     return (
         <View>
-            <Text>Olá {user?.name}</Text>
+            <Text>Olá sodksodkisold</Text>
         </View>
     )
 }

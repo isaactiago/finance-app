@@ -1,4 +1,4 @@
-import { get, save } from "@/storage/userStorage";
+import { get, remove, save } from "@/storage/userStorage";
 import { User } from "@/types/User";
 import { create } from "zustand";
 
@@ -11,6 +11,7 @@ type UserActions = {
     setActive: (active: boolean) => void
     setUser: (user: User) => void
     loadUser: () => void
+    logout: () => void
 }
 
 export const useUserStore = create<UserState & UserActions>((set) => ({
@@ -24,5 +25,9 @@ export const useUserStore = create<UserState & UserActions>((set) => ({
     loadUser: async () => {
         const user = await get()
         set({ user })
+    },
+    logout: async () => {
+        await remove()
+        set({ user: null })
     }
 }))

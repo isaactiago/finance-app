@@ -15,3 +15,7 @@ export async function get(): Promise<User | null> {
     return JSON.parse(response)
 }
 
+export async function remove() {
+    await storage.removeItem(USER_STORAGE_KEY)
+}
+

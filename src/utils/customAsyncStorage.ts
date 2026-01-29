@@ -16,5 +16,12 @@ export const storage = {
         } catch (error) {
             throw error
         }
+    },
+    removeItem: async (key: string) => {
+        try {
+            await AsyncStorage.removeItem(key)
+        } catch (error) {
+            throw error
+        }
     }
 }

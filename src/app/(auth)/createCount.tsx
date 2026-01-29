@@ -1,6 +1,6 @@
-import { Header } from "@/components/header/header";
 import { Button } from "@/components/login/button";
 import { Footer } from "@/components/login/footer";
+import { Header } from "@/components/login/header/header";
 import { Input } from "@/components/login/inpu";
 import { router } from "expo-router";
 import { useState } from "react";
@@ -29,7 +29,7 @@ export default function CreateCount() {
     return (
         <KeyboardAvoidingView
             className="flex-1"
-            behavior={Platform.select({ios: "padding", android: "height"})}
+            behavior={Platform.select({ ios: "padding", android: "height" })}
         >
             <View className="flex-1 bg-black">
                 <View className="items-center justify-center pt-32 pb-32">
@@ -45,9 +45,9 @@ export default function CreateCount() {
                     <Text className="text-white text-2xl font-bold pb-9">Crie sua conta</Text>
 
                     <View className="gap-3 w-full pb-10">
-                        <Input placeholder="Nome" autoCapitalize="none" value={name} onChangeText={setName}/>
-                        <Input placeholder="Email" keyboardType="email-address" autoCapitalize="none" value={email} onChangeText={setEmail}/>
-                        <Input placeholder="Senha" secureTextEntry value={password} onChangeText={setPassword}/>
+                        <Input placeholder="Nome" autoCapitalize="none" value={name} onChangeText={setName} />
+                        <Input placeholder="Email" keyboardType="email-address" autoCapitalize="none" value={email} onChangeText={setEmail} />
+                        <Input placeholder="Senha" secureTextEntry value={password} onChangeText={setPassword} />
                     </View>
 
                     <View
