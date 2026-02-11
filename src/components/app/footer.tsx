@@ -31,10 +31,14 @@ export const Footer = () => {
                 </Pressable>
             </Link>
 
-            <View className="items-center">
-                <Image source={require("@/assets/icons/user.png")}/>
-                <Text className="text-grayScale-500 pt-2">Usuario</Text>
-            </View>
+            <Link href={'/conta'} asChild>
+                <Pressable>
+                    <View className="items-center">
+                        <Image source={require("@/assets/icons/user.png")}/>
+                        <Text className="text-grayScale-500 pt-2">Usuario</Text>
+                    </View>
+                </Pressable>
+            </Link>
         </View>
     )
 }
