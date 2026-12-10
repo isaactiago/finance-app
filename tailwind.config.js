@@ -7,7 +7,9 @@ module.exports = {
   content: ["./src/**/*.{ts,tsx}"],
   presets: [require("nativewind/preset")],
   theme: {
-    extend: {}, //é aqui aonde customiza as cores do twind
+    extend: {
+      colors,
+    }, //é aqui aonde customiza as cores do twind, e tipografia tbm
   },
   plugins: [],
 }

@@ -1,16 +1,12 @@
-//aqui posso criar um objeto para armazanar todas as cores do projeto
-//ex
-
-/* export const colors = {
-    primary: "#000000",
-    secondary: "#FFFFFF",
-
-    gray: {
-        200: "#D4D4D4",
-        300: "#A3A3A3",
-        500: "#737373",
-        800: "#262626",
-        900: "#171717",
+ export const colors = {
+    grayScale: {
+        500: "#2A2A2D",
+        600: "#1C1C22",
+        700: "#121216",
+        800: "#0B0B0E",
+    },
+    green: {
+        greenLight: "#71D697",
+        greenBase: "#30A65D",
     }
 }
- */
